@@ -34,9 +34,9 @@ app_ui <- function() {
       class = "brand",
       htmltools::tags$img(
         class = "brand-logo",
-        alt = "HL7 FHIR",
+        alt = "Agenda FHIR",
         src = paste0("data:image/png;base64,", jsonlite::base64_enc(
-          readBin("www/hl7-fhir-logo.png", what = "raw", n = file.info("www/hl7-fhir-logo.png")$size)
+          readBin("www/logo.png", what = "raw", n = file.info("www/logo.png")$size)
         ))
       ),
       htmltools::tags$span("FHIR TEAM")

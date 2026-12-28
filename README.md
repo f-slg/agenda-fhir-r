@@ -161,4 +161,4 @@ Se pueden proponer mejoras mediante Issues o Pull Requests, utilizando únicamen
 - El código se distribuye bajo [licencia MIT](LICENSE).
 - El caso ACME Salud pertenece al material del FHIR Camp y no está cubierto por esa licencia.
 
-HL7® y FHIR® son marcas registradas de Health Level Seven International. El logo HL7 FHIR se utiliza como referencia al estándar; el proyecto no implica afiliación ni aval oficial de HL7 ni de HL7 Colombia. El logo propio del proyecto (`www/logo.png`) se genera con `docs/logo/logo.R` y no usa marcas de HL7.
+HL7® y FHIR® son marcas registradas de Health Level Seven International. El proyecto no implica afiliación ni aval oficial de HL7 ni de HL7 Colombia. El logo propio del proyecto (`www/logo.png`) se genera con `docs/logo/logo.R` y no usa marcas de HL7.
